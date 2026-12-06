@@ -1,0 +1,13 @@
+TechNova Solutions - Remote Work & Internship Policy (2026)
+
+1. Working Hours and Flexibility
+All remote engineering interns and junior associates are required to complete 20 hours per week. Core collaboration hours are between 2:00 PM and 5:00 PM IST, Monday through Friday. Remaining hours can be completed flexibly around university lecture schedules.
+
+2. Stipend and Hardware Support
+Monthly stipends are processed on the 5th business day of every month via direct bank transfer in INR. Interns using personal laptops receive a monthly internet and electricity allowance of ₹1,500.
+
+3. Code Review and GitHub Guidelines
+All project repositories must include a comprehensive README.md file, a requirements.txt file, and a properly configured .gitignore file to ensure API keys and virtual environments are never committed to public branches.
+
+4. Leave Policy
+Student interns are entitled to up to 5 days of paid exam leave per semester, provided requests are submitted at least 7 days in advance through the internal portal.
